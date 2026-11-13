@@ -394,6 +394,11 @@
     .pdf i.corta { width: 58%; }
     .confeti { position: relative; height: 70px; display: grid; place-items: center; }
     .confeti .ms { font-size: 46px; }
+    .bloqueo { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .bloqueo span.web { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px;
+      background: color-mix(in srgb, currentColor 10%, transparent); font-weight: 800; }
+    .bloqueo span.web s { opacity: .75; }
+    .bloqueo .ms { font-size: 20px; }
     .confeti i { position: absolute; width: 9px; height: 14px; border-radius: 3px; background: var(--t3-texto); animation: flotar 2.4s ease-in-out infinite; }
     .confeti i:nth-of-type(1) { left: 18%; top: 8px; rotate: 20deg; }
     .confeti i:nth-of-type(2) { left: 30%; bottom: 4px; rotate: -30deg; background: var(--acento); animation-delay: .4s; }
@@ -667,6 +672,16 @@
             <h3>¡Confeti!</h3>
             <p>Cuando completas todos tus hábitos del día o ganas una medalla.</p>
             <div class="dibujo confeti" aria-hidden="true"><span class="ms">celebration</span><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="tarjeta aparece" style="grid-column: 1 / -1">
+            <span class="baldosa"><span class="ms" aria-hidden="true">block</span></span>
+            <h3>Lucero Enfoque: adiós a las distracciones en el ordenador</h3>
+            <p>Una extensión para Brave, Chrome, Edge y Opera: mientras haces un Pomodoro, YouTube, TikTok o Instagram quedan tapados, y si intentas entrar se suman 5 minutos. Cada sesión se guarda en Lucero y la ves en el móvil. Viene con Lucero para Windows.</p>
+            <div class="dibujo bloqueo" aria-hidden="true">
+              <span class="web"><span class="ms">block</span><s>youtube.com</s></span>
+              <span class="web"><span class="ms">block</span><s>tiktok.com</s></span>
+              <span class="web"><span class="ms">block</span><s>instagram.com</s></span>
+            </div>
           </article>
         </div>
       </div>
